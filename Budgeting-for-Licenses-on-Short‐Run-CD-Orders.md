@@ -1,0 +1,3 @@
+![alt](https://cdnimg.co/d0eb1a7f-d02b-4dc8-8d6b-34a047d26d50/48c82ae2-872a-48ef-8c25-41a8452f19eb/mechanical-license-for-music-statutory-rate.jpg)
+
+If you’re planning a [_**Short-Run CD or DVD**_](https://atlantadisc.com/mechanical-license-for-music/) project and want a manufacturer that understands the circumstances indie artists, churches, DJs, and small labels deal with, Atlanta Disc is worth a look. They specialize in affordable runs from 25 to 5,000 units, with packaging, printing, and hands-on support that can help you stay organized once your licensing is in place. 
