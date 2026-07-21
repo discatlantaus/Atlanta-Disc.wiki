@@ -1,0 +1,3 @@
+![alt](https://cdnimg.co/d0eb1a7f-d02b-4dc8-8d6b-34a047d26d50/0d984313-12b9-4495-a5ec-ecbd693039a2/cases-for-dvd-and-cd-disc-packaging.jpg)
+
+Jewel cases protect well on a shelf but are more likely to crack. Sleeves save money but don’t offer much impact protection. [_**Digipaks and Eco Wallets**_](https://atlantadisc.com/cases-for-cds-and-dvds/) sit in the middle. They look stronger than a sleeve and often feel more premium, but they aren’t the same as a rigid plastic shell. 
