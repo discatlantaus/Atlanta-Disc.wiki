@@ -1,0 +1,3 @@
+![alt](https://cdnimg.co/d0eb1a7f-d02b-4dc8-8d6b-34a047d26d50/5237d06e-0d43-4b2e-ae00-465577ffa7ef/cd-jewel-case-insert-dimensions-cd-case.jpg)
+
+The good news is that [CD Jewel Case](https://atlantadisc.com/cd-jewel-cases-cd-duplication/) insert dimensions are standardized. Once you understand what each printed piece is supposed to do, the job gets easier. You stop guessing, and you stop paying for avoidable corrections.
