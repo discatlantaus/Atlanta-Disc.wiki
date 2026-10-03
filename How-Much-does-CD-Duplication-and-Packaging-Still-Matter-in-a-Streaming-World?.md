@@ -58,7 +58,7 @@ Step-By-Step: How CD Duplication and Packaging Works
 
 **• Collector’s Value:** Limited edition runs, signed copies, and bonus tracks increase perceived value.
 
-**• Branding:** Professionally packaged CDs reflect an artist’s identity and quality standards. [Get in Touch](mailto:atlantadisc@gmail.com) to learn more about your options.
+**• Branding:** Professionally packaged CDs reflect an artist’s identity and quality standards. [_**Get in Touch**_](mailto:atlantadisc@gmail.com) to learn more about your options.
 
 **Trends and Tips for Better Results**
 
