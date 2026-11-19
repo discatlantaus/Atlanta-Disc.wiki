@@ -1,6 +1,6 @@
 _**Download cards and custom download cards offer a powerful, personal way to connect physical fans with digital content. With creative design, smart tracking, and flexible use cases, they help boost engagement and build lasting relationships.**_
 
-![alt](<img width="864" height="360" alt="image" src="https://github.com/user-attachments/assets/74e92421-3699-4ccb-bbf6-373a059a1802" />)
+![alt](https://assets.sutori.com/user-uploads/image/165790ad-2f6c-43a5-a76c-4b8ce2010b6b/Downloadcards.jpeg)
 
 Explore how [_**Download Cards**_](https://atlantadisc.com/download-cards/) and custom download cards empower creators to share digital content in person. Boost your reach and track engagement with this flexible tool.
 
