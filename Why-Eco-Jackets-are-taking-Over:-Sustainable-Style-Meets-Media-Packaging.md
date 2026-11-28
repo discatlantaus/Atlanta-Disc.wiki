@@ -54,7 +54,7 @@ Several record labels and film studios have already made the switch. For example
 
 • The same year, a major indie festival distributed over 10,000 CDs in eco jackets, saving an estimated 1.2 metric tons of plastic.
 
-These changes aren’t just about optics; they yield real environmental benefits and cost savings over time. [Contact Us](https://atlantadisc.com/contact/) today to learn how eco jackets CD printing can support your next project.
+These changes aren’t just about optics; they yield real environmental benefits and cost savings over time. [_**Contact Us**_](https://atlantadisc.com/contact/) today to learn how eco jackets CD printing can support your next project.
 
 **Future Trends: Where are Eco Jackets Heading Next?**
 
